@@ -24,5 +24,5 @@ Collaborative web development project focused on responsive design and user expe
 ## Technical Skills
 
 - **Web:** HTML, CSS, JavaScript
-- **Programming:** VBA, Python, C, C++, Java
+- **Programming:** VBA, C, C++, Java, Python
 - **Tools:** Git, GitHub
