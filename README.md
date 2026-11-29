@@ -16,8 +16,10 @@ Responsive multi-page restaurant website recreated as part of a front-end develo
 
 [Live Demo](https://wilmetjph.github.io/la-pazza-gioia/)
 
-### [Animal Adoption Website](https://github.com/abdel20-web/projet-adoption-animaux)
+### [Adopte un Compagnon](https://github.com/wilmetjph/adopte-un-compagnon)
 Collaborative web development project focused on responsive design and user experience.
+
+[Live Demo](https://wilmetjph.github.io/adopte-un-compagnon/)
 
 *Work in progress — team project.*
 
