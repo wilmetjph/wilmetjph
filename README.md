@@ -4,6 +4,8 @@ Experienced finance professional with a strong interest in programming and softw
 
 I have hands-on experience with VBA automation and solid foundations in C, C++ and Java. I am currently developing my skills in web development, with the aim of building interactive web applications.
 
+This GitHub profile showcases my web development projects and reflects my ongoing learning journey.
+
 ## Web Development Projects
 
 ### [Flowdesk](https://github.com/wilmetjph/flowdesk)
