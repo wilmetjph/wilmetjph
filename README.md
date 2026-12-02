@@ -9,7 +9,7 @@ This GitHub profile presents my web development projects.
 ## Web Development Projects
 
 ### [Adopte un Compagnon](https://github.com/wilmetjph/adopte-un-compagnon)
-Collaborative web development project focused on responsive design and user experience.
+Collaborative web development project focused on responsive design and user experience as part of a front-end development course.
 
 [Live Demo](https://wilmetjph.github.io/adopte-un-compagnon/)
 
