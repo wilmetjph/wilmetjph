@@ -4,7 +4,7 @@
 
 I have a background in finance and a strong interest in programming.
 
-My interest in coding grew from building VBA tools to automate reporting and recurring business processes. After building a solid foundation in programming through C++ and Java, I am now expanding my skills in web development through self-directed learning and technical training at EFP Brussels.
+My interest in coding grew from building VBA tools to automate reporting and recurring business processes. After building a solid foundations in programming through C++ and Java, I am now expanding my skills in web development through self-directed learning and technical training at EFP Brussels.
 
 I am now focusing on web development through my training at EFP Brussels and personal projects.
 
