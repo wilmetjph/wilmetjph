@@ -1,44 +1,48 @@
 # Jean Wilmet
 
-Experienced finance professional with a strong interest in programming and software development.
+**Web Development | HTML · CSS · JavaScript**
 
-I have hands-on experience with VBA automation and solid foundations in C, C++ and Java. I am currently developing my skills in web development, with the aim of building interactive web applications.
+I have a background in finance and a strong interest in software development.
 
-This GitHub profile presents my web development projects.
+My interest in programming grew from building VBA tools to automate reporting and recurring business processes. I am now focusing on web development through my training at EFP Brussels and personal projects.
 
-## Web Development Projects
+Below is a selection of my web development projects.
 
-### 1. JavaScript
+## Featured Projects
 
-**Whack-a-Mole**
+### Crypto Watch — Cryptocurrency Market Dashboard
 
-Interactive browser game built with HTML, CSS and vanilla JavaScript, featuring dynamic DOM manipulation, timers and score tracking.
+A JavaScript dashboard that retrieves and displays cryptocurrency market data using the CoinGecko API.
 
-[Source Code](https://github.com/wilmetjph/whack-a-mole) | [Live Demo](https://wilmetjph.github.io/whack-a-mole/)
+- Asynchronous requests using `fetch`, `async/await` and `Promise.all`
+- Dynamic DOM manipulation and JSON data processing
+- EUR/USD currency switching
+- Loading states and error handling
 
-**Flowdesk**
+**Stack:** HTML, CSS, JavaScript, CoinGecko API
 
-Responsive pricing page featuring an interactive FAQ section and user interactions implemented with vanilla JavaScript.
+[Live Demo](https://wilmetjph.github.io/crypto-watch/) | [Source Code](https://github.com/wilmetjph/crypto-watch)
 
-[Source Code](https://github.com/wilmetjph/flowdesk) | [Live Demo](https://wilmetjph.github.io/flowdesk/)
+### Adopte un Compagnon — Animal Adoption Website
 
-### 2. HTML & CSS
+A collaborative multi-page website developed during my front-end training at EFP Brussels.
 
-**Adopte un Compagnon**
+- Responsive layouts with CSS Grid and Flexbox
+- Interactive navigation and animal profiles
+- CSS-based components and interactivity
 
-Collaborative multi-page animal adoption website developed as part of a front-end course, focusing on responsive layouts, CSS-based interactivity and user experience.
+**Stack:** HTML, CSS
 
-[Source Code](https://github.com/wilmetjph/adopte-un-compagnon) | [Live Demo](https://wilmetjph.github.io/adopte-un-compagnon/)
+[Live Demo](https://wilmetjph.github.io/adopte-un-compagnon/) | [Source Code](https://github.com/wilmetjph/adopte-un-compagnon)
 
-**La Pazza Gioia**
+### Flowdesk — Interactive Pricing Page
 
-Responsive multi-page restaurant website recreated as part of a front-end development course, focusing on layout, visual consistency and responsive design.
+A responsive web interface with an interactive FAQ section.
 
-[Source Code](https://github.com/wilmetjph/la-pazza-gioia) | [Live Demo](https://wilmetjph.github.io/la-pazza-gioia/)
+- DOM manipulation
+- JavaScript event handling
+- Responsive design
 
-## Technical Skills
+**Stack:** HTML, CSS, JavaScript
 
-- **Web Development:** HTML, CSS, JavaScript
-- **Automation:** VBA
-- **Programming Fundamentals:** C, C++, Java, Python
-- **Tools:** Git, GitHub
+[Live Demo](https://wilmetjph.github.io/flowdesk/) | [Source Code](https://github.com/wilmetjph/flowdesk)
