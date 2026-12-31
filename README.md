@@ -2,7 +2,7 @@
 
 **Web Development | HTML · CSS · JavaScript**
 
-I have a background in finance and a strong interest in software development.
+I have a background in finance and a strong interest in programming.
 
 My interest in programming grew from building VBA tools to automate reporting and recurring business processes. I am now focusing on web development through my training at EFP Brussels and personal projects.
 
